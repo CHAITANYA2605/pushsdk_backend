@@ -21,7 +21,6 @@ public class DeviceService {
 
             return repository.save(existingDevice);
         } else {
-            // 3. Create a brand new record
             device.setCreatedAt(System.currentTimeMillis());
 
             return repository.save(device);

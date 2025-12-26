@@ -33,4 +33,22 @@ public class NotificationController {
                 .timestamp(System.currentTimeMillis())
                 .build();
     }
+
+    @PostMapping("/sendtomulti")
+    public PushNotificationResponse send(
+            @RequestBody @Valid MultiplePushNotificationRequest request) {
+
+        pushService.sendmulti(
+                request.getUserId(),
+                request.getTitle(),
+                request.getBody(),
+                request.getData()
+        );
+
+        return PushNotificationResponse.builder()
+                .status("SUCCESS")
+                .message("Push triggered")
+                .timestamp(System.currentTimeMillis())
+                .build();
+    }
 }
