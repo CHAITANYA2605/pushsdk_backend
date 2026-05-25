@@ -28,8 +28,7 @@ public class FirebaseConfig {
                 log.info("Firebase initialized");
             }
         } catch (Exception e) {
-            throw new RuntimeException("Failed to initialize Firebase", e);
+            log.warn("Default Firebase credentials were not initialized. Tenant Firebase credentials from DB can still be used: {}", e.getMessage());
         }
     }
 }
-

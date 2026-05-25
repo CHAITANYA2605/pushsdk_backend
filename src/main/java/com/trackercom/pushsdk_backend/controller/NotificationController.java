@@ -21,6 +21,7 @@ public class NotificationController {
             @RequestBody @Valid PushNotificationRequest request) {
 
         pushService.send(
+                request.getCompanyId(),
                 request.getUserId(),
                 request.getTitle(),
                 request.getBody(),
@@ -39,6 +40,7 @@ public class NotificationController {
             @RequestBody @Valid MultiplePushNotificationRequest request) {
 
         pushService.sendmulti(
+                request.getCompanyId(),
                 request.getUserId(),
                 request.getTitle(),
                 request.getBody(),

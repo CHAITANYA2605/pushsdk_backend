@@ -1,8 +1,9 @@
 spring:
   application:
     name: push-notification-service
-  mongodb:
-    uri: mongodb://localhost:27017/push_service
+  data:
+    mongodb:
+      uri: mongodb://localhost:27017/event_engagement
 
 server:
   port: 8082

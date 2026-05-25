@@ -10,6 +10,9 @@ import java.util.Map;
 public class MultiplePushNotificationRequest {
 
     @NotBlank
+    private String companyId;
+
+    @NotBlank
     private List<String> userId;
 
 

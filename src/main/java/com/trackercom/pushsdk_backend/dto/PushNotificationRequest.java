@@ -9,6 +9,8 @@ import java.util.Map;
 public class PushNotificationRequest {
 
     @NotBlank
+    private String companyId;
+
     private String userId;
 
 

@@ -16,10 +16,10 @@ public class PushNotification {
     @Id
     private String id;
 
+    private String companyId;
     private String title;
     private String body;
     private Map<String, String> data;
     private String userId;
     private long sentAt;
 }
-
